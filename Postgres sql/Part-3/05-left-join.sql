@@ -21,7 +21,7 @@
 
 -- Instead of left join if we have used inner join, It will remove the 2nd post title
 -- As you can see in the below Table
-       post_title                     comment_body
+      --  post_title                     comment_body
 -- ------------------------------+---------------------------
 --  Backend APIs with PostgreSQL | Please add more examples.
 --  PostgreSQL Joins Explained   | Very clear explanation.
